@@ -607,3 +607,143 @@ footer {
     }
 
 }
+
+
+/* ===== Tampilan HP ===== */
+
+.sidebar .menu-toggle {
+    display: none;
+}
+
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        max-height: 100vh;
+        bottom: auto;
+        border-right: none;
+        border-bottom: 1px solid #806b42;
+        padding: 14px 15px;
+        z-index: 100;
+    }
+
+    .logo {
+        font-size: 18px;
+        letter-spacing: 3px;
+        text-align: left;
+    }
+
+    .sidebar .menu-toggle {
+        display: block;
+        position: absolute;
+        top: 8px;
+        right: 12px;
+        width: auto;
+        margin: 0;
+        padding: 8px 12px;
+        border: 1px solid #806b42;
+        color: #e6c77d;
+        font-size: 14px;
+    }
+
+    .logo-small,
+    .menu-title,
+    .sidebar-bottom,
+    .sidebar > button:not(.menu-toggle) {
+        display: none;
+    }
+
+    .sidebar.open .logo-small {
+        display: block;
+        text-align: left;
+        font-size: 10px;
+        margin-bottom: 10px;
+    }
+
+    .sidebar.open .menu-title {
+        display: block;
+    }
+
+    .sidebar.open > button:not(.menu-toggle) {
+        display: block;
+        font-size: 14px;
+        padding: 11px;
+    }
+
+    .sidebar.open .sidebar-bottom {
+        display: block;
+        margin-top: 25px;
+    }
+
+    .content {
+        width: 100%;
+        margin-left: 0;
+        padding: 12px;
+        padding-top: 70px;
+    }
+
+    .home-banner {
+        min-height: 320px;
+        padding: 25px;
+    }
+
+    .banner-text h1 {
+        font-size: 32px;
+        letter-spacing: 3px;
+    }
+
+    .section-intro {
+        margin: 30px auto;
+    }
+
+    .section-intro h2 {
+        font-size: 24px;
+    }
+
+    .page-heading {
+        padding: 30px 0;
+    }
+
+    .page-heading h1,
+    .house-detail h1 {
+        font-size: 26px;
+        letter-spacing: 3px;
+    }
+
+    .wide-image {
+        max-height: 220px;
+    }
+
+    .text-content {
+        margin: 25px auto;
+    }
+
+    .video-about {
+        height: 240px;
+    }
+
+    .about-title {
+        padding: 20px;
+    }
+
+    .about-title h1,
+    .video-title h1 {
+        font-size: 26px;
+        letter-spacing: 3px;
+    }
+
+    .house-card img {
+        height: 180px;
+    }
+
+    .gallery-grid img {
+        height: 200px;
+    }
+
+    .contact-box {
+        padding: 18px;
+    }
+
+}

@@ -55,3 +55,27 @@ function sendMessage() {
     return false;
 
 }
+
+// menu untuk tampilan HP
+
+function toggleMenu() {
+
+    document.querySelector(".sidebar").classList.toggle("open");
+
+}
+
+var menuButtons = document.querySelectorAll(".sidebar > button");
+
+for (var i = 0; i < menuButtons.length; i++) {
+
+    if (!menuButtons[i].classList.contains("menu-toggle")) {
+
+        menuButtons[i].addEventListener("click", function () {
+
+            document.querySelector(".sidebar").classList.remove("open");
+
+        });
+
+    }
+
+}
