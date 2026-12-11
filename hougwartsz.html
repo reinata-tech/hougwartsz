@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hogwarts Alumni</title>
+    <link rel="stylesheet" href="hougwartsz.css">
+</head>
+
+<body>
+
+<div class="website">
+
+    <aside class="sidebar">
+
+        <h2 class="logo">HOGWARTS</h2>
+        <p class="logo-small">ALUMNI ARCHIVE</p>
+
+        <div class="menu-title">MAIN MENU</div>
+
+        <button onclick="showPage('home')">⌂ Home</button>
+        <button onclick="showPage('about')">✦ About Hogwarts</button>
+        <button onclick="showPage('houses')">♜ The Four Houses</button>
+
+        <div class="menu-title">WIZARDING WORLD</div>
+
+        <button onclick="showPage('spells')">✧ Spells</button>
+        <button onclick="showPage('characters')">♙ Characters</button>
+        <button onclick="showPage('gallery')">▧ Gallery</button>
+
+        <div class="menu-title">INFORMATION</div>
+
+        <button onclick="showPage('contact')">✉️ Contact</button>
+        <button onclick="showPage('sitemap')">☰ Sitemap</button>
+
+        <div class="sidebar-bottom">
+            <p>Professor Reinata Granger</p>
+            <p>WIZARDING WORLD</p>
+
+            <audio controls>
+                <source src="hogwarts.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+    </aside>
+
+
+    <main class="content">
+
+
+        <section id="home" class="page active">
+
+            <div class="home-banner">
+
+                <div class="banner-text">
+
+                    <p class="small-heading">
+                        WELCOME TO THE WIZARDING WORLD
+                    </p>
+
+                    <h1>HOGWARTS<br>ALUMNI</h1>
+
+                    <p>
+                        A place where magic, friendship, and unforgettable
+                        memories become part of history.
+                    </p>
+
+                    <button class="gold-button"
+                        onclick="showPage('about')">
+                        Explore Hogwarts
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="section-intro">
+
+                <p class="small-heading">
+                    THE SCHOOL OF WITCHCRAFT AND WIZARDRY
+                </p>
+
+                <h2>Welcome to Hogwarts</h2>
+
+                <p>
+                    Hogwarts is a magical school where young witches
+                    and wizards learn about spells, potions, magical
+                    creatures, and the history of the wizarding world.
+                </p>
+
+            </div>
+
+
+            <div class="home-cards">
+
+                <div class="info-card">
+                    <h3>The Houses</h3>
+                    <p>Discover the four houses of Hogwarts.</p>
+                    <button onclick="showPage('houses')">Explore</button>
+                </div>
+
+                <div class="info-card">
+                    <h3>Spells</h3>
+                    <p>Learn about famous spells and charms.</p>
+                    <button onclick="showPage('spells')">Explore</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="about" class="page">
+
+            <div class="video-about">
+
+                <video autoplay muted loop playsinline>
+                    <source src="homebg.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+                <div class="about-title">
+
+                    <p class="small-heading">
+                        THE HISTORY OF MAGIC
+                    </p>
+
+                    <h1>ABOUT HOGWARTS</h1>
+
+                </div>
+
+            </div>
+
+
+            <div class="text-content">
+
+                <h2>The School of Witchcraft and Wizardry</h2>
+
+                <p>
+                    Hogwarts School of Witchcraft and Wizardry is a
+                    magical school where young witches and wizards
+                    learn to use magic, discover their abilities,
+                    and build friendships.
+                </p>
+
+
+                <h2>History of Hogwarts</h2>
+
+                <p>
+                    Hogwarts was founded by four great witches and
+                    wizards: Godric Gryffindor, Helga Hufflepuff,
+                    Rowena Ravenclaw, and Salazar Slytherin.
+                    Each founder created a house based on the
+                    qualities they valued most.
+                </p>
+
+
+                <h2>School Subjects</h2>
+
+                <ul>
+                    <li>Potions</li>
+                    <li>Charms</li>
+                    <li>Transfiguration</li>
+                    <li>Herbology</li>
+                    <li>Defence Against the Dark Arts</li>
+                    <li>Astronomy</li>
+                    <li>History of Magic</li>
+                </ul>
+
+
+                <h2>Life at Hogwarts</h2>
+
+                <p>
+                    Students attend magical classes, explore the
+                    castle, participate in house activities, and
+                    learn important lessons about courage, loyalty,
+                    wisdom, and ambition.
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="houses" class="page">
+
+            <div class="video-banner">
+
+                <video controls>
+                    <source src="housesbg.mp4" type="video/mp4">
+                    Your browser does not support video.
+                </video>
+
+                <div class="video-title">
+                    <p>FOUR HOUSES, ONE SCHOOL</p>
+                    <h1>THE HOUSES</h1>
+                </div>
+
+            </div>
+
+
+            <div class="section-intro">
+
+                <h2>Choose Your House</h2>
+
+                <p>
+                    Each Hogwarts house has its own values, history,
+                    and identity. Discover which house represents you.
+                </p>
+
+            </div>
+
+
+            <div class="house-grid">
+
+                <div class="house-card gryffindor">
+
+                    <img src="gryffindor.jpg" alt="Gryffindor">
+
+                    <h2>GRYFFINDOR</h2>
+
+                    <p>Courage, bravery, determination.</p>
+
+                    <button onclick="showPage('gryffindor')">
+                        Discover House
+                    </button>
+
+                </div>
+
+
+                <div class="house-card hufflepuff">
+
+                    <img src="hufflepuff.jpg" alt="Hufflepuff">
+
+                    <h2>HUFFLEPUFF</h2>
+
+                    <p>Patience, loyalty, hard work.</p>
+
+                    <button onclick="showPage('hufflepuff')">
+                        Discover House
+                    </button>
+
+                </div>
+
+
+                <div class="house-card ravenclaw">
+
+                    <img src="ravenclaw.jpg" alt="Ravenclaw">
+
+                    <h2>RAVENCLAW</h2>
+
+                    <p>Wisdom, intelligence, creativity.</p>
+
+                    <button onclick="showPage('ravenclaw')">
+                        Discover House
+                    </button>
+
+                </div>
+
+
+                <div class="house-card slytherin">
+
+                    <img src="slytherin.jpg" alt="Slytherin">
+
+                    <h2>SLYTHERIN</h2>
+
+                    <p>Ambition, leadership, resourcefulness.</p>
+
+                    <button onclick="showPage('slytherin')">
+                        Discover House
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="gryffindor" class="page house-detail">
+
+            <p class="small-heading">THE HOUSE OF COURAGE</p>
+
+            <h1>GRYFFINDOR</h1>
+
+            <img class="wide-image"
+                src="gryffindor.jpg"
+                alt="Gryffindor">
+
+            <div class="text-content">
+
+                <h2>About Gryffindor</h2>
+
+                <p>
+                    Gryffindor values courage, bravery, determination,
+                    and standing up for what is right. Its symbol is
+                    the lion and its colours are scarlet and gold.
+                </p>
+
+                <h2>Famous Members</h2>
+
+                <p>
+                    Harry Potter, Hermione Granger, Ron Weasley,
+                    and Albus Dumbledore.
+                </p>
+
+                <h2>Potions</h2>
+
+                <div class="detail-card">
+                    <h3>Felix Felicis</h3>
+                    <p>
+                        A potion known as Liquid Luck. It gives
+                        the drinker temporary good fortune.
+                    </p>
+                </div>
+
+                <h2>Spells</h2>
+
+                <div class="detail-card">
+                    <h3>Expecto Patronum</h3>
+                    <p>
+                        A charm that creates a protective Patronus.
+                    </p>
+                </div>
+
+                <h2>Subjects</h2>
+
+                <div class="detail-card">
+                    <p>
+                        Defence Against the Dark Arts, Charms,
+                        Transfiguration, and Potions.
+                    </p>
+                </div>
+
+            </div>
+
+            <button onclick="showPage('houses')">
+                Back to Houses
+            </button>
+
+        </section>
+
+
+
+        <section id="hufflepuff" class="page house-detail">
+
+            <p class="small-heading">THE HOUSE OF LOYALTY</p>
+
+            <h1>HUFFLEPUFF</h1>
+
+            <img class="wide-image"
+                src="hufflepuff.jpg"
+                alt="Hufflepuff">
+
+            <div class="text-content">
+
+                <h2>About Hufflepuff</h2>
+
+                <p>
+                    Hufflepuff values loyalty, patience, fairness,
+                    and dedication. Its symbol is the badger and
+                    its colours are yellow and black.
+                </p>
+
+                <h2>Famous Members</h2>
+
+                <p>
+                    Newt Scamander, Cedric Diggory,
+                    and Nymphadora Tonks.
+                </p>
+
+                <h2>Potions</h2>
+
+                <div class="detail-card">
+                    <h3>Wiggenweld Potion</h3>
+                    <p>
+                        A healing potion used to restore strength
+                        and help recover from injuries.
+                    </p>
+                </div>
+
+                <h2>Spells</h2>
+
+                <div class="detail-card">
+                    <h3>Reparo</h3>
+                    <p>
+                        A spell used to repair broken objects.
+                    </p>
+                </div>
+
+                <h2>Subjects</h2>
+
+                <div class="detail-card">
+                    <p>
+                        Herbology, Care of Magical Creatures,
+                        Charms, and Potions.
+                    </p>
+                </div>
+
+            </div>
+
+            <button onclick="showPage('houses')">
+                Back to Houses
+            </button>
+
+        </section>
+
+
+
+        <section id="ravenclaw" class="page house-detail">
+
+            <p class="small-heading">THE HOUSE OF WISDOM</p>
+
+            <h1>RAVENCLAW</h1>
+
+            <img class="wide-image"
+                src="ravenclaw.jpg"
+                alt="Ravenclaw">
+
+            <div class="text-content">
+
+                <h2>About Ravenclaw</h2>
+
+                <p>
+                    Ravenclaw values intelligence, wisdom, creativity,
+                    and curiosity. Its symbol is the eagle and its
+                    colours are blue and bronze.
+                </p>
+
+                <h2>Famous Members</h2>
+
+                <p>
+                    Luna Lovegood, Cho Chang, and Filius Flitwick.
+                </p>
+
+                <h2>Potions</h2>
+
+                <div class="detail-card">
+                    <h3>Baruffio's Brain Elixir</h3>
+                    <p>
+                        A fictional potion associated with improving
+                        mental ability.
+                    </p>
+                </div>
+
+                <h2>Spells</h2>
+
+                <div class="detail-card">
+                    <h3>Accio</h3>
+                    <p>
+                        A summoning charm that brings an object
+                        toward the caster.
+                    </p>
+                </div>
+
+                <h2>Subjects</h2>
+
+                <div class="detail-card">
+                    <p>
+                        Astronomy, Ancient Runes, Charms,
+                        and Transfiguration.
+                    </p>
+                </div>
+
+            </div>
+
+            <button onclick="showPage('houses')">
+                Back to Houses
+            </button>
+
+        </section>
+
+
+
+        <section id="slytherin" class="page house-detail">
+
+            <p class="small-heading">THE HOUSE OF AMBITION</p>
+
+            <h1>SLYTHERIN</h1>
+
+            <img class="wide-image"
+                src="slytherin.jpg"
+                alt="Slytherin">
+
+            <div class="text-content">
+
+                <h2>About Slytherin</h2>
+
+                <p>
+                    Slytherin values ambition, leadership, determination,
+                    and resourcefulness. Its symbol is the serpent and
+                    its colours are green and silver.
+                </p>
+
+                <h2>Famous Members</h2>
+
+                <p>
+                    Severus Snape, Merlin, and Draco Malfoy.
+                </p>
+
+                <h2>Potions</h2>
+
+                <div class="detail-card">
+                    <h3>Polyjuice Potion</h3>
+                    <p>
+                        A potion that allows a person to temporarily
+                        take another person's appearance.
+                    </p>
+                </div>
+
+                <h2>Spells</h2>
+
+                <div class="detail-card">
+                    <h3>Serpensortia</h3>
+                    <p>
+                        A spell that conjures a snake.
+                    </p>
+                </div>
+
+                <h2>Subjects</h2>
+
+                <div class="detail-card">
+                    <p>
+                        Potions, Defence Against the Dark Arts,
+                        Charms, and Transfiguration.
+                    </p>
+                </div>
+
+            </div>
+
+            <button onclick="showPage('houses')">
+                Back to Houses
+            </button>
+
+        </section>
+
+
+        <section id="spells" class="page">
+
+            <div class="page-heading">
+
+                <p class="small-heading">MAGICAL KNOWLEDGE</p>
+
+                <h1>FAMOUS SPELLS</h1>
+
+            </div>
+
+
+            <div class="spell-grid">
+
+                <div class="detail-card">
+                    <h2>Accio</h2>
+                    <p>Summoning Charm</p>
+                    <p>Summons an object toward the caster.</p>
+                    <button onclick="alert('Accio: Summons an object toward the caster.')">
+                        Read More
+                    </button>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Lumos</h2>
+                    <p>Charm</p>
+                    <p>Creates light at the tip of a wand.</p>
+                    <button onclick="alert('Lumos: Creates light at the tip of a wand.')">
+                        Read More
+                    </button>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Expecto Patronum</h2>
+                    <p>Patronus Charm</p>
+                    <p>Creates a protective Patronus.</p>
+                    <button onclick="alert('Expecto Patronum: Creates a protective Patronus.')">
+                        Read More
+                    </button>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Reparo</h2>
+                    <p>Repairing Charm</p>
+                    <p>Repairs broken objects.</p>
+                    <button onclick="alert('Reparo: Repairs broken objects.')">
+                        Read More
+                    </button>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Alohomora</h2>
+                    <p>Unlocking Charm</p>
+                    <p>Unlocks doors and other locked objects.</p>
+                    <button onclick="alert('Alohomora: Unlocks doors and locked objects.')">
+                        Read More
+                    </button>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Wingardium Leviosa</h2>
+                    <p>Levitation Charm</p>
+                    <p>Makes objects levitate.</p>
+                    <button onclick="alert('Wingardium Leviosa: Makes objects levitate.')">
+                        Read More
+                    </button>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Protego</h2>
+                    <p>Shield Charm</p>
+                    <p>Creates a magical protective shield.</p>
+                    <button onclick="alert('Protego: Creates a magical protective shield.')">
+                        Read More
+                    </button>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Incendio</h2>
+                    <p>Fire-Making Spell</p>
+                    <p>Produces fire.</p>
+                    <button onclick="alert('Incendio: Produces fire.')">
+                        Read More
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="characters" class="page">
+
+            <div class="page-heading">
+
+                <p class="small-heading">WITCHES AND WIZARDS</p>
+
+                <h1>CHARACTERS</h1>
+
+            </div>
+
+
+            <div class="character-grid">
+
+                <div class="detail-card">
+                    <h2>Harry Potter</h2>
+                    <p>Gryffindor</p>
+                    <p>Known as the Boy Who Lived.</p>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Hermione Granger</h2>
+                    <p>Gryffindor</p>
+                    <p>Known for her intelligence and dedication to learning.</p>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Ron Weasley</h2>
+                    <p>Gryffindor</p>
+                    <p>Harry's loyal friend and companion.</p>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Luna Lovegood</h2>
+                    <p>Ravenclaw</p>
+                    <p>Known for her unique perspective and imagination.</p>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Draco Malfoy</h2>
+                    <p>Slytherin</p>
+                    <p>A student from the Malfoy wizarding family.</p>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Cedric Diggory</h2>
+                    <p>Hufflepuff</p>
+                    <p>Known for his fairness and sporting talent.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="gallery" class="page">
+
+            <div class="page-heading">
+
+                <p class="small-heading">MAGICAL MEMORIES</p>
+
+                <h1>GALLERY</h1>
+
+            </div>
+
+
+            <div class="gallery-grid">
+
+                <img src="hogwarts.jpg" alt="Hogwarts Castle">
+
+                <img src="gryffindor.jpg" alt="Gryffindor House">
+
+                <img src="hufflepuff.jpg" alt="Hufflepuff House">
+
+                <img src="ravenclaw.jpg" alt="Ravenclaw House">
+
+                <img src="slytherin.jpg" alt="Slytherin House">
+
+            </div>
+
+        </section>
+
+
+
+        <section id="contact" class="page">
+
+            <div class="page-heading">
+
+                <p class="small-heading">SEND AN OWL</p>
+
+                <h1>CONTACT US</h1>
+
+            </div>
+
+
+            <div class="contact-box">
+
+                <h2>Write Your Message</h2>
+
+                <form onsubmit="return sendMessage()">
+
+                    <label>Your Name</label>
+
+                    <input type="text"
+                        id="visitorName"
+                        placeholder="Enter your name"
+                        required>
+
+
+                    <label>Your Email</label>
+
+                    <input type="email"
+                        id="visitorEmail"
+                        placeholder="Enter your email"
+                        required>
+
+
+                    <label>Message</label>
+
+                    <textarea id="visitorMessage"
+                        placeholder="Write your message..."
+                        required></textarea>
+
+
+                    <button type="submit" class="gold-button">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+        <section id="sitemap" class="page">
+
+            <div class="page-heading">
+
+                <p class="small-heading">FIND YOUR WAY</p>
+
+                <h1>SITEMAP</h1>
+
+            </div>
+
+
+            <div class="sitemap-grid">
+
+                <div class="detail-card">
+                    <h2>Main Menu</h2>
+                    <ul class="sitemap-links">
+                        <li><button onclick="showPage('home')">Home</button></li>
+                        <li><button onclick="showPage('about')">About Hogwarts</button></li>
+                        <li><button onclick="showPage('houses')">The Four Houses</button></li>
+                    </ul>
+                </div>
+
+                <div class="detail-card">
+                    <h2>The Four Houses</h2>
+                    <ul class="sitemap-links">
+                        <li><button onclick="showPage('gryffindor')">Gryffindor</button></li>
+                        <li><button onclick="showPage('hufflepuff')">Hufflepuff</button></li>
+                        <li><button onclick="showPage('ravenclaw')">Ravenclaw</button></li>
+                        <li><button onclick="showPage('slytherin')">Slytherin</button></li>
+                    </ul>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Wizarding World</h2>
+                    <ul class="sitemap-links">
+                        <li><button onclick="showPage('spells')">Spells</button></li>
+                        <li><button onclick="showPage('characters')">Characters</button></li>
+                        <li><button onclick="showPage('gallery')">Gallery</button></li>
+                    </ul>
+                </div>
+
+                <div class="detail-card">
+                    <h2>Information</h2>
+                    <ul class="sitemap-links">
+                        <li><button onclick="showPage('contact')">Contact</button></li>
+                        <li><button onclick="showPage('sitemap')">Sitemap</button></li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <footer>
+
+            <p>HOGWARTS ALUMNI ARCHIVE</p>
+
+            <p>Reinata Archives Magical World</p>
+
+            <p>© 2026 Reinata Granger. All Rights Reserved.</p>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+<script src="hougwartsz.js"></script>
+
+</body>
+</html>
